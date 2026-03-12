@@ -1,0 +1,84 @@
+Name,SMILES,CID,Molecular_Weight,LogP,Predicted_Targets,Heavy_Atoms,Lipinski_Pass,QED,Traditional_Use,Type
+Withaferin A,CC1=C(C(=O)O[C@H](C1)[C@@H](C)[C@H]2CC[C@@H]3[C@@]2(CC[C@H]4[C@H]3C[C@@H]5[C@]6([C@@]4(C(=O)C=C[C@@H]6O)C)O5)C)CO,265237,470.6,3.8,NF-κB; HSP90,34,TRUE,0.485108076,"Stress, fatigue, neuroprotection",Herbal
+Eugenol,COC1=C(C=CC(=C1)CC=C)O,3314,164.2,2,TRPV1; COX-2,12,TRUE,0.693279663,"Cold, fever, immunity",Herbal
+Curcumin,COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC(=C(C=C2)O)OC)O,969516,368.4,3.2,COX-2; STAT3,27,TRUE,0.548122832,"Inflammation, skin, liver health",Herbal
+Demethoxycurcumin,COC1=C(C=CC(=C1)/C=C/C(=O)CC(=O)/C=C/C2=CC=C(C=C2)O)O,5469424,338.4,3.3,"COX-2, STAT3",25,TRUE,0.597270305,"Inflammation, skin, liver health",Herbal
+Tinosporaside,C[C@@]12CC[C@H]3C(=O)O[C@@H](C[C@]3([C@@H]1C(=O)C=C[C@H]2O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O)C)C5=COC=C5,14194109,492.5,0.2,Immunomodulatory targets,35,TRUE,0.43978512,"Immunity, fever, diabetes",Herbal
+Berberine,COC1=C(C2=C[N+]3=C(C=C2C=C1)C4=CC5=C(C=C4CC3)OCO5)OC,2353,336.4,3.6,DNA gyrase; P-glycoprotein,25,TRUE,0.674490557,"Immunity, fever, diabetes",Herbal
+Gallic acid,C1=C(C=C(C(=C1O)O)O)C(=O)O,370,170.12,0.7,Antioxidant enzymes,12,TRUE,0.45988823,"Digestion, anti-aging, vitamin C source",Herbal
+Triterpenoids,C[C@@]12CC[C@]3(CCC(C[C@H]3C1=CC[C@H]4[C@]2(CC=C5[C@@]4(C[C@@H]([C@@H]([C@@]5(C)O)O)O)C)C)(C)C)C(=O)O,71597391,472.7,3.9,HMG-CoA reductase,34,TRUE,0.409135374,"Heart health, cholesterol",Herbal
+Piperine,C1CCN(CC1)C(=O)/C=C/C=C/C2=CC3=C(C=C2)OCO3,638024,285.34,3.5,TRPV1; P-glycoprotein,21,TRUE,0.632788302,"Digestion, respiratory",Herbal
+Piplartine,COC1=CC(=CC(=C1OC)OC)/C=C/C(=O)N2CCC=CC2=O,637858,317.34,2.1,Unknown,23,TRUE,0.77766012,"Digestion, respiratory",Herbal
+Chavicine,C1CCN(CC1)C(=O)/C=C\C=C/C2=CC3=C(C=C2)OCO3,1548912,285.34,3.5,"TRPV1, P-glycoprotein",21,TRUE,0.632788302,"Digestion, bioenhancer",Herbal
+Gingerol,CCCCC[C@@H](CC(=O)CCC1=CC(=C(C=C1)O)OC)O,442793,294.4,2.5,"TRPV1, COX-2",21,TRUE,0.650129666,"Nausea, digestion, inflammation",Herbal
+Shogaol,CCCCC/C=C/C(=O)CCC1=CC(=C(C=C1)O)OC,5281794,276.4,3.7,"TRPV1, COX-2",20,TRUE,0.546700729,"Nausea, digestion, inflammation",Herbal
+Cissamine,C[N@@+]12CCC3=CC(=C(C=C3[C@@H]1CC4=C(C2)C(=C(C=C4)OC)O)O)OC,3082134,342.4,2.6,Acetylcholinesterase,25,TRUE,0.82414352,"Menstrual issues, immunity",Herbal
+Quercetin,C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O,5280343,302.23,1.5,"PI3K, mTOR, Nrf2",22,TRUE,0.43419044,"Antioxidant, nutrition",Herbal
+Kaempferol,C1=CC(=CC=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O,5280863,286.24,1.9,"PI3K, mTOR, Nrf2",21,TRUE,0.545851399,"Antioxidant, nutrition",Herbal
+Boeravinone B,CC1=C(C2=C(C=C1O)OC3=C(C2=O)C4=CC=CC=C4OC3O)O,14018348,312.27,2.4,Topoisomerase,23,TRUE,0.589681586,"Kidney, edema, diuretic",Herbal
+Ellagic acid,C1=C2C3=C(C(=C1O)O)OC(=O)C4=CC(=C(C(=C43)OC2=O)O)O,5281855,302.19,1.1,DNA protection,22,TRUE,0.216284536,"Diabetes, digestion",Herbal
+Liquiritin,C1[C@H](OC2=C(C1=O)C=CC(=C2)O)C3=CC=C(C=C3)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O,503737,418.4,0.4,MAO inhibitor,30,TRUE,0.472356989,"Throat, ulcers, adaptogenic",Herbal
+Leucocyanidin,C1=CC(=C(C=C1C2C(C(C3=C(C=C(C=C3O2)O)O)O)O)O)O,71629,306.27,-0.8,Antioxidant,22,TRUE,0.433876333,"Diabetes, digestive issues",Herbal
+Bergapten,COC1=C2C=CC(=O)OC2=CC3=C1C=CO3,2355,216.19,2.3,Photosensitizer,16,TRUE,0.586359034,"Diabetes, digestive issues",Herbal
+Cuminaldehyde,CC(C)C1=CC=C(C=C1)C=O,326,148.2,2.7,Antimicrobial,11,TRUE,0.589055324,"Digestion, flatulence",Herbal
+Thymol,CC1=CC(=C(C=C1)C(C)C)O,6989,150.22,3.3,Antimicrobial,11,TRUE,0.652274036,"Digestion, flatulence",Herbal
+Anethole,C/C=C/C1=CC=C(C=C1)OC,637563,148.2,3.3,Estrogen receptor,11,TRUE,0.626215555,"Gas, digestion, hormonal support",Herbal
+Fenchone,CC1(C2CCC(C2)(C1=O)C)C,14525,152.23,2.3,GABA modulation,11,TRUE,0.520631018,"Gas, digestion, hormonal support",Herbal
+Trigonelline,C[N+]1=CC=CC(=C1)C(=O)[O-],5570,137.14,1.2,Glucose metabolism,10,TRUE,0.459810869,"Diabetes, lactation support",Herbal
+Thymoquinone,CC1=CC(=O)C(=CC1=O)C(C)C,10281,164.2,2,Anti-inflammatory,12,TRUE,0.552254959,"Immunity, asthma, skin",Herbal
+Nigellone,CC(C)C1=CC(=O)C2(C(C1=O)C3(C2C(=O)C(=CC3=O)C(C)C)C)C,398941,328.4,2.1,COX/LOX inhibitor,24,TRUE,0.781410787,"Immunity, asthma, skin",Herbal
+Forskolin,CC(=O)O[C@H]1[C@H]([C@@H]2[C@]([C@H](CCC2(C)C)O)([C@@]3([C@@]1(O[C@@](CC3=O)(C)C=C)C)O)C)O,47936,410.5,1,Adenylate cyclase,29,TRUE,0.467163809,"Fat loss, hypertension",Herbal
+Jatamansone, CC(C)[C@@H]1CC[C@@]2(CCCC(=O)[C@@]2(C1)C)C,10198387,222.37,4.4,GABA-A,16,TRUE,0.649313328,"Sleep, anxiety",Herbal
+Valeranone,CC(C)[C@H]1CC[C@]2(CCCC(=O)[C@]2(C1)C)C ,171455,222.37,4.4,Sedative,16,TRUE,0.649313328,"Sleep, anxiety",Herbal
+Cyperene,C[C@@H]1CC[C@@H]2CC3=C(CC[C@]13C2(C)C)C,12308843,204.35,4.3,Unknown,15,TRUE,0.507410106,"Fever, digestion",Herbal
+Rotundone,C[C@H]1CC[C@H](CC2=C1C(=O)C[C@@H]2C)C(=C)C ,5321003,218.33,3.7,TRPA1 agonist,16,TRUE,0.609901632,"Fever, digestion",Herbal
+Ferulic acid,COC1=C(C=CC(=C1)/C=C/C(=O)O)O,445858,194.18,1.5,Antioxidant,14,TRUE,0.715320211,"Bleeding disorders, skin",Herbal
+Catechol,C1=CC=C(C(=C1)O)O,289,110.11,0.9,Toxicity target,8,TRUE,0.490727669,Menstrual health,Herbal
+Conessine,C[C@H]1[C@H]2CC[C@@H]3[C@@]2(CC[C@H]4[C@H]3CC=C5[C@@]4(CC[C@@H](C5)N(C)C)C)CN1C,441082,356.6,4.9,Antimicrobial,26,TRUE,0.622176795,"Dysentery, anti-diarrheal",Herbal
+Holarrhenine,C[C@H]1[C@H]2CC[C@@H]3[C@]2(CN1C)[C@@H](C[C@H]4[C@H]3CC=C5[C@@]4(CC[C@@H](C5)N(C)C)C)O,12310556,372.6,3.7,Antimicrobial,27,TRUE,0.709756606,"Dysentery, anti-diarrheal",Herbal
+Palmatine,COC1=C(C2=C[N+]3=C(C=C2C=C1)C4=CC(=C(C=C4CC3)OC)OC)OC,19009,352.4,3.7,Unknown,26,TRUE,0.675154532,"Eye, skin, infection",Herbal
+Mimosine,C1=CN(C=C(C1=O)O)C[C@@H](C(=O)O)N,440473,198.18,-3.5,Iron chelation,14,TRUE,0.575228346,"Wound healing, piles",Herbal
+Vasicine,C1CN2CC3=CC=CC=C3N=C2[C@H]1O,667496,188.23,0.4,Bronchodilator,14,TRUE,0.665717375,"Cough, cold, respiratory",Herbal
+Vasicinone,C1CN2C(=NC3=CC=CC=C3C2=O)[C@H]1O,442935,202.21,0.4,Bronchodilator,15,TRUE,0.688136224,"Cough, cold, respiratory",Herbal
+Echitamine,C/C=C\1/C[N@@+]2(CC[C@@]34[C@@]2([C@H](C[C@@H]1[C@@]3(CO)C(=O)OC)O)NC5=CC=CC=C45)C,124841315,385.5,0.7,Antimalarial,28,TRUE,0.407386515,"Antimalarial, fever",Herbal
+Scholaricine,C[C@@H]([C@@H]1CN2CC[C@@]34[C@@H]2C[C@@H]1C(=C3NC5=C4C=CC=C5O)C(=O)OC)O,50900051,356.4,1.6,Antimalarial,26,TRUE,0.551455542,"Antimalarial, fever",Herbal
+Marmelosin,CC(=CCOC1=C2C(=CC3=C1OC=C3)C=CC(=O)O2)C,10212,270.28,3.4,Photosensitizer,20,TRUE,0.534977247,"Diarrhea, IBS",Herbal
+Skimmianine,COC1=C(C2=C(C=C1)C(=C3C=COC3=N2)OC)OC,6760,259.26,2.8,Antifungal,19,TRUE,0.723302992,"Diarrhea, IBS",Herbal
+Aspirin,CC(=O)OC1=CC=CC=C1C(=O)O,2244,180.16,1.19,COX-1;COX-2,13,TRUE,0.75,"Pain, inflammation",Western
+Ibuprofen,CC(C)CC1=CC=C(C=C1)C(C)C(=O)O,3672,206.28,3.97,COX-1;COX-2,15,TRUE,0.79,"Pain, fever",Western
+Metformin,CN(C)C(=N)N=C(N)N,4091,129.16,-1.43,AMPK,9,TRUE,0.45,Diabetes,Western
+Diazepam,CN1C(=O)CN=C(C2=C1C=CC(=C2)Cl)C3=CC=CC=C3,3016,284.74,2.99,GABA-A,20,TRUE,0.67,"Anxiety, sedation",Western
+Ciprofloxacin,C1CC1N2C=C(C(=O)C3=CC(=C(C=C32)N4CCNCC4)F)C(=O)O,2764,331.34,0.28,DNA gyrase,24,FALSE,0.53,Antibacterial,Western
+Simvastatin,CCC(C)(C)C(=O)OC1C(C)=C2C=CC(CCC3OC(=O)CC(O)CC3)C(=O)C2C1C,54454,418.57,4.68,HMG-CoA reductase,30,FALSE,0.62,Cholesterol,Western
+Fluoxetine,CNCCC(C1=CC=CC=C1)OC2=CC=C(C=C2)C(F)(F)F,3386,309.33,4.05,Serotonin transporter,22,TRUE,0.67,Depression,Western
+Atorvastatin,CC(C)C1=C(C(=O)NC2=CC=CC=C2)C(=CC(=N1)C3=CC=C(C=C3)F)C4=CC=CC=C4CC(CC(=O)O)O,60823,558.64,5.36,HMG-CoA reductase,36,FALSE,0.57,Cholesterol,Western
+Ranitidine,CN(C)CC1=CC=C(O1)CSCNCCN=C(N)NCC[N+](=O)[O-],3001,314.41,0.27,Histamine H2 receptor,22,TRUE,0.51,Acidity,Western
+Amoxicillin,CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N)C3=CC=C(C=C3)O)C(=O)N2C1=O,33613,365.4,0.87,Penicillin-binding proteins,28,TRUE,0.55,Infection,Western
+Omeprazole,COC1=CC2=C(C=C1N=C2S(=O)CC3=NC=C(C(=C3OC)C)OC,4594,345.42,2,Proton pump,24,TRUE,0.66,Acidity,Western
+Paracetamol,CC(=O)NC1=CC=C(C=C1)O,1983,151.16,0.49,COX-2,11,TRUE,0.69,"Pain, fever",Western
+Lisinopril,CCOC(=O)C(CC1=CC=CC=C1)NC(C)C(=O)N2CCC[C@H]2C(=O)O,5362119,405.49,1.72,ACE inhibitor,28,TRUE,0.54,Hypertension,Western
+Losartan,CCCCC1=NC(=C(N1)C2=CC=C(C=C2)C3=CC=CC=C3C4=NNN=N4)CO,3961,422.91,4.5,Angiotensin II receptor,27,TRUE,0.63,Hypertension,Western
+Warfarin,CCC(=O)C(C1=CC=CC=C1)C2=C(C(=O)C3=CC=CC=C3O2)O,54678486,308.33,2.7,Vitamin K reductase,22,TRUE,0.72,Anticoagulant,Western
+Sertraline,CN[C@H]1CCC[C@@H]2C1=CC=CC=C2C3=CC(=C(C=C3)Cl)Cl,68617,306.23,4.83,Serotonin transporter,20,TRUE,0.71,Depression,Western
+Propranolol,CC(CNCCOC1=CC=CC2=CC=CC=C21)O,4946,259.35,3.48,Beta-adrenergic receptor,19,TRUE,0.72,Hypertension,Western
+Amlodipine,CCOC(=O)C1=C(COCCN)NC(=C(C1C2=CC=CC=C2Cl)C(=O)OC)C,2162,408.88,3.39,Calcium channel,27,TRUE,0.65,Hypertension,Western
+Venlafaxine,CN(C)C(C1=CC=C(C=C1)OC)C2(CCCCC2)O,5656,277.4,2.77,Serotonin-norepinephrine reuptake inhibitor,20,TRUE,0.71,Depression,Western
+Pantoprazole,COC1=C(C=NC(=C1)CS(=O)C2=NC3=C(N2)C=C(C=C3)OC(F)F)OC,4679,383.37,1.8,Proton pump,25,TRUE,0.64,Acidity,Western
+Cetirizine,C1CN(CCN1CCOCC(=O)O)C(C2=CC=CC=C2)C3=CC=C(C=C3)Cl,2678,388.89,3.45,Histamine H1 receptor,27,TRUE,0.63,Allergy,Western
+Loratadine,CCOC(=O)N1CCC(=C2C3=CC=CC=C3CCC4=C2N=C(C=C4)Cl)CC1,3957,382.89,5.2,Histamine H1 receptor,27,TRUE,0.81,Allergy,Western
+Montelukast,CC(C)(O)C1=CC=CC=C1CCC(C2=CC=CC(=C2)C=CC3=NC4=C(C=CC(=C4)Cl)C=C3)SCC5CC5CC(=O)O,5281040,586.18,6.3,Leukotriene receptor,40,FALSE,0.42,Asthma,Western
+Pregabalin,CC(C)CC(CC(=O)O)CN,5486971,159.23,0.6,Voltage-gated calcium channel,11,TRUE,0.53,Neuropathic pain,Western
+Gabapentin,C1CCC(CC1)(CN)CC(=O)O,3446,171.24,0.7,Voltage-gated calcium channel,12,TRUE,0.53,Neuropathic pain,Western
+Duloxetine,CNCC[C@H](OC1=CC=CC2=CC=CC=C21)C3=CC=CS3,60835,297.42,4.3,Serotonin-norepinephrine reuptake inhibitor,20,TRUE,0.74,Depression,Western
+Escitalopram,CN(C)CCC[C@](C1=CC=C(C=C1)F)(C2=C3C=CC(=CC3=CC=C2)C#N)O,146570,324.39,3.8,Serotonin transporter,23,TRUE,0.72,Depression,Western
+Rosuvastatin,CC(C)C1=C(C(=NC(=N1)C2=CC=C(C=C2)F)N(C)S(=O)(=O)C)C=CC(CC(=O)O)O,446157,481.54,1.3,HMG-CoA reductase,32,FALSE,0.52,Cholesterol,Western
+Pravastatin,CCC[C@H](C)C(=O)O[C@H]1C(C)=C2C=CC(CCC3OC(=O)CC(O)CC3)C(=O)C2C1C,54687,424.53,2.6,HMG-CoA reductase,29,TRUE,0.61,Cholesterol,Western
+Clopidogrel,COC(=O)[C@@H](C1=CC=CC=C1Cl)C2=CC3=C(S2)CCN3,60606,321.82,3,P2Y12 receptor,21,TRUE,0.74,Anticoagulant,Western
+Tramadol,CN(C)C[C@H]1[C@@H](C2=CC(=CC=C2)OC)CCCC1O,33741,263.38,2.4,Mu-opioid receptor,19,TRUE,0.71,Pain,Western
+Fexofenadine,CC(C)(C1=CC=C(C=C1)C(CCCN2CCC(CC2)C(C3=CC=CC=C3)(C4=CC=CC=C4)O)O)C(=O)O,3348,501.65,3.7,Histamine H1 receptor,36,FALSE,0.52,Allergy,Western
+Levothyroxine,NC[C@H](C(=O)O)C1=CC(=C(C(=C1)OC2=CC(=C(C(=C2)I)O)I)I,5819,776.87,4.1,Thyroid hormone receptor,27,FALSE,0.32,Hypothyroidism,Western
+Liothyronine,NC[C@H](C(=O)O)C1=CC(=C(C(=C1)OC2=CC(=C(C(=C2)I)O)I)I,5920,650.97,3.7,Thyroid hormone receptor,23,FALSE,0.42,Hypothyroidism,Western
+Metoprolol,CC(CNCCOC1=CC=C(C=C1)CCOC)O,4171,267.36,1.88,Beta-1 adrenergic receptor,19,TRUE,0.72,Hypertension,Western
+Carvedilol,COC1=CC=CC=C1OCCNCC(COC2=CC3=C(C=C2)C4=CC=CC=C4N3)O,2585,406.48,3.8,Beta-1 adrenergic receptor; Alpha-1 adrenergic receptor,28,TRUE,0.71,Hypertension,Western
+Bisoprolol,CC(CNCCOC1=CC=C(C=C1)COCCOC(C)C)O,2405,325.44,1.9,Beta-1 adrenergic receptor,23,TRUE,0.71,Hypertension,Western
+Nebivolol,CC(C)C1=CC(=CC(=C1O)CC2CC(C(C2)O)NCC(C3=CC(=C(C=C3)F)F)O)O,71301,405.52,3.8,Beta-1 adrenergic receptor,28,TRUE,0.72,Hypertension,Western

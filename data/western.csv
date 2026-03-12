@@ -1,0 +1,39 @@
+Name,Molecular_Weight,LogP,SMILES,QED,CID,Heavy_Atoms,Lipinski_Pass,Traditional_Use,Predicted_Targets
+Aspirin,180.16,1.19,CC(=O)OC1=CC=CC=C1C(=O)O,0.75,2244,13,TRUE,"Pain, inflammation",COX-1;COX-2
+Ibuprofen,206.28,3.97,CC(C)CC1=CC=C(C=C1)C(C)C(=O)O,0.79,3672,15,TRUE,"Pain, fever",COX-1;COX-2
+Metformin,129.16,-1.43,CN(C)C(=N)N=C(N)N,0.45,4091,9,TRUE,Diabetes,AMPK
+Diazepam,284.74,2.99,CN1C(=O)CN=C(C2=C1C=CC(=C2)Cl)C3=CC=CC=C3,0.67,3016,20,TRUE,"Anxiety, sedation",GABA-A
+Ciprofloxacin,331.34,0.28,C1CC1N2C=C(C(=O)C3=CC(=C(C=C32)N4CCNCC4)F)C(=O)O,0.53,2764,24,FALSE,Antibacterial,DNA gyrase
+Simvastatin,418.57,4.68,CCC(C)(C)C(=O)OC1C(C)=C2C=CC(CCC3OC(=O)CC(O)CC3)C(=O)C2C1C,0.62,54454,30,FALSE,Cholesterol,HMG-CoA reductase
+Fluoxetine,309.33,4.05,CNCCC(C1=CC=CC=C1)OC2=CC=C(C=C2)C(F)(F)F,0.67,3386,22,TRUE,Depression,Serotonin transporter
+Atorvastatin,558.64,5.36,CC(C)C1=C(C(=O)NC2=CC=CC=C2)C(=CC(=N1)C3=CC=C(C=C3)F)C4=CC=CC=C4CC(CC(=O)O)O,0.57,60823,36,FALSE,Cholesterol,HMG-CoA reductase
+Ranitidine,314.41,0.27,CN(C)CC1=CC=C(O1)CSCNCCN=C(N)NCC[N+](=O)[O-],0.51,3001,22,TRUE,Acidity,Histamine H2 receptor
+Amoxicillin,365.4,0.87,CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N)C3=CC=C(C=C3)O)C(=O)N2C1=O,0.55,33613,28,TRUE,Infection,Penicillin-binding proteins
+Omeprazole,345.42,2,COC1=CC2=C(C=C1N=C2S(=O)CC3=NC=C(C(=C3OC)C)OC,0.66,4594,24,TRUE,Acidity,Proton pump
+Paracetamol,151.16,0.49,CC(=O)NC1=CC=C(C=C1)O,0.69,1983,11,TRUE,"Pain, fever",COX-2
+Lisinopril,405.49,1.72,CCOC(=O)C(CC1=CC=CC=C1)NC(C)C(=O)N2CCC[C@H]2C(=O)O,0.54,5362119,28,TRUE,Hypertension,ACE inhibitor
+Losartan,422.91,4.5,CCCCC1=NC(=C(N1)C2=CC=C(C=C2)C3=CC=CC=C3C4=NNN=N4)CO,0.63,3961,27,TRUE,Hypertension,Angiotensin II receptor
+Warfarin,308.33,2.7,CCC(=O)C(C1=CC=CC=C1)C2=C(C(=O)C3=CC=CC=C3O2)O,0.72,54678486,22,TRUE,Anticoagulant,Vitamin K reductase
+Sertraline,306.23,4.83,CN[C@H]1CCC[C@@H]2C1=CC=CC=C2C3=CC(=C(C=C3)Cl)Cl,0.71,68617,20,TRUE,Depression,Serotonin transporter
+Propranolol,259.35,3.48,CC(CNCCOC1=CC=CC2=CC=CC=C21)O,0.72,4946,19,TRUE,Hypertension,Beta-adrenergic receptor
+Amlodipine,408.88,3.39,CCOC(=O)C1=C(COCCN)NC(=C(C1C2=CC=CC=C2Cl)C(=O)OC)C,0.65,2162,27,TRUE,Hypertension,Calcium channel
+Venlafaxine,277.4,2.77,CN(C)C(C1=CC=C(C=C1)OC)C2(CCCCC2)O,0.71,5656,20,TRUE,Depression,Serotonin-norepinephrine reuptake inhibitor
+Pantoprazole,383.37,1.8,COC1=C(C=NC(=C1)CS(=O)C2=NC3=C(N2)C=C(C=C3)OC(F)F)OC,0.64,4679,25,TRUE,Acidity,Proton pump
+Cetirizine,388.89,3.45,C1CN(CCN1CCOCC(=O)O)C(C2=CC=CC=C2)C3=CC=C(C=C3)Cl,0.63,2678,27,TRUE,Allergy,Histamine H1 receptor
+Loratadine,382.89,5.2,CCOC(=O)N1CCC(=C2C3=CC=CC=C3CCC4=C2N=C(C=C4)Cl)CC1,0.81,3957,27,TRUE,Allergy,Histamine H1 receptor
+Montelukast,586.18,6.3,CC(C)(O)C1=CC=CC=C1CCC(C2=CC=CC(=C2)C=CC3=NC4=C(C=CC(=C4)Cl)C=C3)SCC5CC5CC(=O)O,0.42,5281040,40,FALSE,Asthma,Leukotriene receptor
+Pregabalin,159.23,0.6,CC(C)CC(CC(=O)O)CN,0.53,5486971,11,TRUE,Neuropathic pain,Voltage-gated calcium channel
+Gabapentin,171.24,0.7,C1CCC(CC1)(CN)CC(=O)O,0.53,3446,12,TRUE,Neuropathic pain,Voltage-gated calcium channel
+Duloxetine,297.42,4.3,CNCC[C@H](OC1=CC=CC2=CC=CC=C21)C3=CC=CS3,0.74,60835,20,TRUE,Depression,Serotonin-norepinephrine reuptake inhibitor
+Escitalopram,324.39,3.8,CN(C)CCC[C@](C1=CC=C(C=C1)F)(C2=C3C=CC(=CC3=CC=C2)C#N)O,0.72,146570,23,TRUE,Depression,Serotonin transporter
+Rosuvastatin,481.54,1.3,CC(C)C1=C(C(=NC(=N1)C2=CC=C(C=C2)F)N(C)S(=O)(=O)C)C=CC(CC(=O)O)O,0.52,446157,32,FALSE,Cholesterol,HMG-CoA reductase
+Pravastatin,424.53,2.6,CCC[C@H](C)C(=O)O[C@H]1C(C)=C2C=CC(CCC3OC(=O)CC(O)CC3)C(=O)C2C1C,0.61,54687,29,TRUE,Cholesterol,HMG-CoA reductase
+Clopidogrel,321.82,3,COC(=O)[C@@H](C1=CC=CC=C1Cl)C2=CC3=C(S2)CCN3,0.74,60606,21,TRUE,Anticoagulant,P2Y12 receptor
+Tramadol,263.38,2.4,CN(C)C[C@H]1[C@@H](C2=CC(=CC=C2)OC)CCCC1O,0.71,33741,19,TRUE,Pain,Mu-opioid receptor
+Fexofenadine,501.65,3.7,CC(C)(C1=CC=C(C=C1)C(CCCN2CCC(CC2)C(C3=CC=CC=C3)(C4=CC=CC=C4)O)O)C(=O)O,0.52,3348,36,FALSE,Allergy,Histamine H1 receptor
+Levothyroxine,776.87,4.1,NC[C@H](C(=O)O)C1=CC(=C(C(=C1)OC2=CC(=C(C(=C2)I)O)I)I,0.32,5819,27,FALSE,Hypothyroidism,Thyroid hormone receptor
+Liothyronine,650.97,3.7,NC[C@H](C(=O)O)C1=CC(=C(C(=C1)OC2=CC(=C(C(=C2)I)O)I)I,0.42,5920,23,FALSE,Hypothyroidism,Thyroid hormone receptor
+Metoprolol,267.36,1.88,CC(CNCCOC1=CC=C(C=C1)CCOC)O,0.72,4171,19,TRUE,Hypertension,Beta-1 adrenergic receptor
+Carvedilol,406.48,3.8,COC1=CC=CC=C1OCCNCC(COC2=CC3=C(C=C2)C4=CC=CC=C4N3)O,0.71,2585,28,TRUE,Hypertension,Beta-1 adrenergic receptor; Alpha-1 adrenergic receptor
+Bisoprolol,325.44,1.9,CC(CNCCOC1=CC=C(C=C1)COCCOC(C)C)O,0.71,2405,23,TRUE,Hypertension,Beta-1 adrenergic receptor
+Nebivolol,405.52,3.8,CC(C)C1=CC(=CC(=C1O)CC2CC(C(C2)O)NCC(C3=CC(=C(C=C3)F)F)O)O,0.72,71301,28,TRUE,Hypertension,Beta-1 adrenergic receptor
